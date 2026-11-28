@@ -8,6 +8,10 @@ export type ChangelogMeta = {
 };
 
 export const changelog: ChangelogMeta[] = [
+  { id: "2026-11-editions", date: "2026-11-25", version: "0.3.0", tags: ["Platform", "Licensing"] },
+  { id: "2026-11-print", date: "2026-11-16", version: "0.2.2", tags: ["Accounting", "Mobile"] },
+  { id: "2026-11-pos", date: "2026-11-14", version: "0.2.1", tags: ["POS"] },
+  { id: "2026-11-subscription", date: "2026-11-07", version: "0.2.0", tags: ["Platform", "Subscription"] },
   {
     id: "2026-07-foundation",
     date: "2026-07-15",

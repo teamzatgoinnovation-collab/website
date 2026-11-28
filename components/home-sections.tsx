@@ -1,3 +1,4 @@
+import { getTranslations } from "next-intl/server";
 import { getSiteT } from "@/lib/site-content";
 import {
   ArrowRight, BarChart3, Boxes, Calculator, Cloud, Download, Layers, LayoutDashboard, MoonStar, Package, Plug,
@@ -104,6 +105,38 @@ export async function ProductsGrid() {
         </div>
 
       </div>
+    </Section>
+  );
+}
+
+/** What is new: the latest shipped features, with a link to the updates page. */
+export async function LatestFeatures() {
+  const t = await getTranslations("latestFeatures");
+  const items: { key: "subscription" | "editions" | "pos" | "print"; Icon: LucideIcon }[] = [
+    { key: "subscription", Icon: Calculator },
+    { key: "editions", Icon: ShieldCheck },
+    { key: "pos", Icon: ShoppingBag },
+    { key: "print", Icon: Smartphone },
+  ];
+  return (
+    <Section className="!py-10 md:!py-12">
+      <MotionReveal className="mb-6 max-w-xl">
+        <p className="m-eyebrow mb-3 inline-flex items-center gap-2"><span aria-hidden className="h-0.5 w-6 rounded bg-[var(--m-accent)]" />{t("eyebrow")}</p>
+        <h2 className="font-display text-3xl font-bold tracking-tight md:text-4xl">{t("title")}</h2>
+        <p className="mt-3 text-sm leading-relaxed text-m-muted md:text-base">{t("desc")}</p>
+      </MotionReveal>
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {items.map(({ key, Icon }, i) => (
+          <MotionReveal key={key} delay={i * 0.06}>
+            <div className="m-tile flex h-full flex-col gap-3 p-5">
+              <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--m-accent-soft)] text-[var(--m-accent)]"><Icon className="h-5 w-5" aria-hidden /></span>
+              <h3 className="font-display text-lg font-semibold tracking-tight">{t(`${key}Title`)}</h3>
+              <p className="text-sm leading-relaxed text-m-muted">{t(`${key}Body`)}</p>
+            </div>
+          </MotionReveal>
+        ))}
+      </div>
+      <Link href="/updates" className="m-btn m-btn-primary mt-6 inline-flex">{t("more")}<ArrowRight className="h-4 w-4 rtl:rotate-180" /></Link>
     </Section>
   );
 }

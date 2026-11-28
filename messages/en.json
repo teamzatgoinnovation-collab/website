@@ -275,7 +275,13 @@
         "question": "Can we mix field and desktop apps?",
         "answer": "Yes. Most customers start with Tracker and add ZatGo VanSale, Delivery, Warehouse, or desktop tools as needed."
       }
-    ]
+    ],
+    "billingTitle": "Free for a month, then monthly or yearly",
+    "billingIntro": "Every ZatGo ERP site starts with one month free. After that you subscribe, billed monthly or yearly for each site.",
+    "billingTrial": "1 month free trial with every ZatGo app included",
+    "billingPeriod": "Monthly or yearly billing, set for each site",
+    "billingEditions": "Editions decide which modules each site includes",
+    "billingSafe": "If a trial ends, your data stays safe and viewable until you subscribe"
   },
   "contactPage": {
     "title": "Contact",
@@ -370,6 +376,22 @@
     "2026-05-roadmap": {
       "title": "Product catalog published",
       "summary": "Flagship focus on Tracker across web, mobile, and desktop — with ZatGo VanSale, Delivery, and more products on the roadmap."
+    },
+    "2026-11-editions": {
+      "title": "Editions and licensing",
+      "summary": "Choose an edition and switch modules on per site. Signed offline licences with expiry, user and company limits, and a Licence page that shows what is included and when it ends."
+    },
+    "2026-11-print": {
+      "title": "A4 and 80mm invoice printing, and cards on phones",
+      "summary": "Choose A4 or 80mm invoice printing per user, and see long Desk tables as easy cards on a phone."
+    },
+    "2026-11-pos": {
+      "title": "POS: cash sessions, split payments and credit sales",
+      "summary": "Open and close the till with cash sessions, split a payment across cash, card and bank, sell on credit, and show only the POS pages each site needs."
+    },
+    "2026-11-subscription": {
+      "title": "Free trial and monthly or yearly subscription",
+      "summary": "Start with one month free, then subscribe monthly or yearly. Your trial days and subscription status show inside ZatGo, and your data stays safe if a trial ends."
     }
   },
   "pricing": {
@@ -1632,5 +1654,19 @@
     "whatsappMessage": "Hello ZatGo, I would like to talk to your team.",
     "rateLimited": "You have sent many messages. Please wait a few minutes or contact us on WhatsApp.",
     "unavailable": "The assistant is unavailable right now. Please book a demo or message us on WhatsApp."
+  },
+  "latestFeatures": {
+    "eyebrow": "What's new",
+    "title": "Latest features",
+    "desc": "New in ZatGo ERP, built for real day-to-day business.",
+    "more": "See all updates",
+    "subscriptionTitle": "Free trial and yearly billing",
+    "subscriptionBody": "One month free, then monthly or yearly. See your trial days and plan status inside ZatGo.",
+    "editionsTitle": "Editions and licensing",
+    "editionsBody": "Choose an edition, switch modules on per site, and manage signed licences with expiry and limits.",
+    "posTitle": "A stronger POS",
+    "posBody": "Cash sessions, split payments, bank and credit sales, and only the POS pages each site needs.",
+    "printTitle": "Printing and mobile",
+    "printBody": "A4 or 80mm invoices per user, and Desk tables shown as easy cards on phones."
   }
 }

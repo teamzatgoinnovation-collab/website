@@ -6,7 +6,7 @@ import { HeroMotion, MotionReveal } from "@/components/motion-reveal";
 import { SpaceStepsSlideshow } from "@/components/space-steps-slideshow";
 import { HeroHeadline } from "@/components/hero-headline";
 import { Skyline } from "@/components/illustrations/skyline";
-import { PhoneShowcaseSection, ProductsGrid, WhyGrid } from "@/components/home-sections";
+import { LatestFeatures, PhoneShowcaseSection, ProductsGrid, WhyGrid } from "@/components/home-sections";
 import { Section } from "@/components/section";
 import { spaceUrl } from "@/content/site";
 import { Link } from "@/i18n/navigation";
@@ -67,6 +67,7 @@ export default async function HomePage({ params }: Props) {
       </section>
 
       <ProductsGrid />
+      <LatestFeatures />
       <PhoneShowcaseSection />
       <WhyGrid />
 

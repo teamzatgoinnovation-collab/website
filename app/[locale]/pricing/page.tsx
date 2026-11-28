@@ -71,6 +71,15 @@ export default async function PricingPage({ params }: Props) {
       <PageHero image={heroImage} eyebrow={t("eyebrow")} title={t("heading")} description={t("description")} tone="violet" icon={BadgeCheck} icons={[BadgeCheck, Layers, Users, ShieldCheck, Sparkles, Receipt]} />
       <Section>
       <JsonLd data={faqJsonLd(faq)} />
+      <MotionReveal className="mb-8 rounded-3xl border border-m-line bg-[var(--m-surface)] p-6 md:p-8">
+        <h2 className="font-display text-2xl font-semibold tracking-tight">{t("billingTitle")}</h2>
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-m-muted">{t("billingIntro")}</p>
+        <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+          {(["billingTrial", "billingPeriod", "billingEditions", "billingSafe"] as const).map((k) => (
+            <li key={k} className="flex items-start gap-2.5 text-sm"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[var(--m-teal)]" aria-hidden />{t(k)}</li>
+          ))}
+        </ul>
+      </MotionReveal>
             <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
         {tiers.map((tier, ti) => (
           <div
